@@ -1,0 +1,10 @@
+name: astrbot_plugin_dual_brain
+display_name: 大肥鱼双脑
+desc: 主脑维持人格和对话，辅助脑提供技术判断。按会话管理任务和可恢复项目，支持向量和小模型判定、人工复盘、手动后台咨询与限轮辩论。
+help: 配置辅助脑 provider id 后使用。发送 /gpt 帮助 查看命令。
+version: v0.4.0
+author: zexuan604
+repo: ""
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.30.0"
